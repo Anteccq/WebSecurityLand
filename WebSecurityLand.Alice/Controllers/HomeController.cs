@@ -7,9 +7,6 @@ namespace WebSecurityLand.Alice.Controllers
 
     public class HomeController : Controller
     {
-        [HttpGet("/login")]
-        public IActionResult Login() => View();
-
         [HttpGet("/")]
         public IActionResult Index(string? search)
         {
